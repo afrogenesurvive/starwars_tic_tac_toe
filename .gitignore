@@ -1,0 +1,14 @@
+# macOS
+.DS_Store
+*.swp
+*~
+
+# Logs
+*.log
+
+# Editor/IDE
+.vscode/
+.idea/
+
+# Misc
+Thumbs.db
